@@ -1,0 +1,33 @@
+project: AFPred
+name: resnet_sweep
+method: grid  # or 'grid', 'bayes'
+metric:
+  name: val_f1_score  # metric to optimize
+  goal: maximize
+parameters:
+  dataloader_workers:
+    value: 1
+  weight_decay:
+    value: 0.0
+  lr:
+    values: [0.001]
+  batch_size:
+    values: [200]
+  dropout:
+    values: [0.2]
+  criterion:
+    values:
+      - criterion: "FocalBCE"
+        criterion_hp: {'alpha': 0.5, 'gamma': 2.0}
+      - criterion: "FocalBCE" # "SeqFocalMultiClass"
+        criterion_hp: {'alpha': 0.25, 'gamma': 2.0}
+      - criterion: "FocalBCE"
+        criterion_hp: {'alpha': 0.75, 'gamma': 2.0}
+program: DeepHF/run/run_af_pred.py
+command:
+  - ${env}
+  - python
+  - ${program}
+  - "--config"
+  - ResNetConfig
+  - "--sweep"
