@@ -24,5 +24,6 @@
 
 - [ ] Supervised framework.
 - [ ] Clean dataset for each task.
+- [ ] Data read API function.
 - [ ] Validate on FaceAI collected data.
 - [ ] Transfer Learning code for BP.
