@@ -8,7 +8,7 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
-from DeepECG.model.resnet_t_dist import MetaResNet1d
+from DeepPPG.model.resnet_t_dist import MetaResNet1d
 
 def save_best_model(model_path, save_path, model_name):
     model = torch.load(model_path)

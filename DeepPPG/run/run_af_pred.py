@@ -10,11 +10,11 @@ parent_dir = os.path.dirname(os.path.dirname(script_dir))
 sys.path.append(parent_dir)
 import wandb
 from torch.utils.data import DataLoader, random_split
-from DeepECG.dataset.dataset import ECGDataset
-from DeepECG.config import add_to_config, seed_everything
-from DeepECG.config import ResNetConfig
-from DeepECG.model.resnet1d import ResNet1d
-from DeepECG.training.seq2one_trainer import Seq2OneTrainer
+from DeepPPG.dataset.dataset import ECGDataset
+from DeepPPG.config import add_to_config, seed_everything
+from DeepPPG.config import ResNetConfig
+from DeepPPG.model.resnet1d import ResNet1d
+from DeepPPG.training.seq2one_trainer import Seq2OneTrainer
 
 
 def main(config_type, 

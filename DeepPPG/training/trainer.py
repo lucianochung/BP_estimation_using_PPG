@@ -1,17 +1,19 @@
-from DeepECG.utils.saver import load_checkpoint, save_whole_model, load_whole_model
 import os
 import pathlib
 import json
 import torch
 from torch.utils.data import Dataset, DataLoader
 import wandb
-from DeepECG.utils.saver import save_checkpoint
+from DeepPPG.utils.saver import save_checkpoint
 import copy
 from typing import Dict, Tuple, List, Optional
-from DeepECG.config import PredConfig
-from DeepECG.utils import loss
 from tqdm import tqdm
 from contextlib import nullcontext
+
+from DeepPPG.utils.saver import load_checkpoint, save_whole_model, load_whole_model
+from DeepPPG.config import PredConfig
+from DeepPPG.utils import loss
+
 
 
 class BaseTrainer:

@@ -12,11 +12,11 @@ import torch
 from torch.utils.data import Dataset, DataLoader
 
 
-from DeepECG.config import PredConfig
-from DeepECG.utils import landmark_metrics
-from DeepECG.utils import loss
-from DeepECG.model.base import to_tensor
-from DeepECG.training.trainer import BaseTrainer
+from DeepPPG.config import PredConfig
+from DeepPPG.utils import landmark_metrics
+from DeepPPG.utils import loss
+from DeepPPG.model.base import to_tensor
+from DeepPPG.training.trainer import BaseTrainer
 
 
 

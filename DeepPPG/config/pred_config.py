@@ -2,7 +2,7 @@ import wandb
 import os
 from pathlib import Path
 import torch
-from DeepECG.config.base import BaseConfig
+from DeepPPG.config.base import BaseConfig
 
 
 class PredConfig(BaseConfig):
