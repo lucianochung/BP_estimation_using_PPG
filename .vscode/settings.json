@@ -1,0 +1,6 @@
+{
+  "python.defaultInterpreterPath": "/Users/luciano/Documents/GitHub/Benchmark_PPG_rPPG/env/bin/python",
+  "python.terminal.activateEnvironment": true,
+  "python.experiments.optOutFrom": ["All"],
+  "terminal.integrated.defaultProfile.osx": "bash"
+}

@@ -1,0 +1,17 @@
+{
+  "os": "macOS-10.16-x86_64-i386-64bit",
+  "python": "CPython 3.10.9",
+  "startedAt": "2025-08-18T08:03:20.251746Z",
+  "program": "/Users/luciano/Documents/GitHub/Benchmark_PPG_rPPG/DeepPPG/dataset/ppgv2.py",
+  "codePath": "DeepPPG/dataset/ppgv2.py",
+  "codePathLocal": "DeepPPG/dataset/ppgv2.py",
+  "git": {
+    "remote": "https://github.com/mato00/Benchmark_PPG_rPPG.git",
+    "commit": "27aa7f2ff7dc4d27b8023803cdb571d8018c336e"
+  },
+  "email": "lucianochung05@gmail.com",
+  "root": "/Users/luciano/Documents/GitHub/Benchmark_PPG_rPPG",
+  "host": "lucianos-mbp.lan",
+  "executable": "/Users/luciano/Documents/GitHub/Benchmark_PPG_rPPG/env/bin/python",
+  "writerId": "pyrkakwizum2rnphf3f15baxudr6z6gi"
+}

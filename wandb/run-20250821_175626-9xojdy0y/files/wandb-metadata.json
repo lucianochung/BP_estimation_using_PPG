@@ -1,0 +1,37 @@
+{
+  "os": "macOS-10.16-x86_64-i386-64bit",
+  "python": "CPython 3.10.9",
+  "startedAt": "2025-08-21T09:56:26.108570Z",
+  "program": "/Users/luciano/Documents/GitHub/Benchmark_PPG_rPPG/DeepPPG/dataset/ppgv2.py",
+  "codePath": "DeepPPG/dataset/ppgv2.py",
+  "codePathLocal": "DeepPPG/dataset/ppgv2.py",
+  "git": {
+    "remote": "https://github.com/mato00/Benchmark_PPG_rPPG.git",
+    "commit": "27aa7f2ff7dc4d27b8023803cdb571d8018c336e"
+  },
+  "email": "lucianochung05@gmail.com",
+  "root": "/Users/luciano/Documents/GitHub/Benchmark_PPG_rPPG",
+  "host": "lucianos-mbp.lan",
+  "executable": "/Users/luciano/Documents/GitHub/Benchmark_PPG_rPPG/env/bin/python",
+  "cpu_count": 8,
+  "cpu_count_logical": 8,
+  "disk": {
+    "/": {
+      "total": "494384795648",
+      "used": "196166733824"
+    }
+  },
+  "memory": {
+    "total": "17179869184"
+  },
+  "apple": {
+    "name": "Unknown",
+    "ecpuCores": 2,
+    "pcpuCores": 6,
+    "gpuCores": 14,
+    "memoryGb": 16,
+    "swapTotalBytes": "3221225472",
+    "ramTotalBytes": "17179869184"
+  },
+  "writerId": "p4l5zjqbredd1mvxxc4w45xxrjxdn9h3"
+}

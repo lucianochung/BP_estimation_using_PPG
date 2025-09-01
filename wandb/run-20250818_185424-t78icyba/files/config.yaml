@@ -1,0 +1,63 @@
+_wandb:
+    value:
+        cli_version: 0.21.1
+        e:
+            49f6redjmbjowujm4r93i5ifrcosta37:
+                apple:
+                    ecpuCores: 2
+                    gpuCores: 14
+                    memoryGb: 16
+                    name: Unknown
+                    pcpuCores: 6
+                    ramTotalBytes: "17179869184"
+                    swapTotalBytes: "4294967296"
+                codePath: DeepPPG/dataset/ppgv2.py
+                codePathLocal: DeepPPG/dataset/ppgv2.py
+                cpu_count: 8
+                cpu_count_logical: 8
+                disk:
+                    /:
+                        total: "494384795648"
+                        used: "196328325120"
+                email: lucianochung05@gmail.com
+                executable: /Users/luciano/Documents/GitHub/Benchmark_PPG_rPPG/env/bin/python
+                git:
+                    commit: 27aa7f2ff7dc4d27b8023803cdb571d8018c336e
+                    remote: https://github.com/mato00/Benchmark_PPG_rPPG.git
+                host: lucianos-mbp.lan
+                memory:
+                    total: "17179869184"
+                os: macOS-10.16-x86_64-i386-64bit
+                program: /Users/luciano/Documents/GitHub/Benchmark_PPG_rPPG/DeepPPG/dataset/ppgv2.py
+                python: CPython 3.10.9
+                root: /Users/luciano/Documents/GitHub/Benchmark_PPG_rPPG
+                startedAt: "2025-08-18T10:54:24.150574Z"
+                writerId: 49f6redjmbjowujm4r93i5ifrcosta37
+        m: []
+        python_version: 3.10.9
+        t:
+            "1":
+                - 1
+                - 5
+                - 53
+            "2":
+                - 1
+                - 5
+                - 53
+            "3":
+                - 2
+                - 14
+            "4": 3.10.9
+            "5": 0.21.1
+            "12": 0.21.1
+            "13": darwin-x86_64
+batch_size:
+    value: 8
+dropout:
+    value: 0.3
+epochs:
+    value: 5
+lr:
+    value: 0.001
+optimizer:
+    value: adam
